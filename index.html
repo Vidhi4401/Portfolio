@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Vidhi — AI Engineer</title>
+<meta name="description" content="Vidhi Panchal, AI Engineer. Projects in AI, document automation and full-stack development with Python, FastAPI and React.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%232dd4bf'/><text x='16' y='23' text-anchor='middle' font-family='Arial' font-size='20' font-weight='700' fill='%23141414'>V</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=DM+Mono:wght@400&display=swap" rel="stylesheet">
 <style>
@@ -201,12 +203,6 @@ section.sec{padding:60px 0 20px;scroll-margin-top:50px}
 /* contact */
 .ct{text-align:center;padding:60px 26px}
 .ct h2{font-size:clamp(34px,7vw,88px);letter-spacing:-.045em;line-height:1;font-weight:700;margin:12px 0 28px}.ct h2 em{font-style:normal;color:var(--accent)}
-/* modal */
-#m{position:fixed;inset:0;z-index:90;display:grid;place-items:center;padding:20px;background:rgba(0,0,0,.55);backdrop-filter:blur(6px);opacity:0;pointer-events:none;transition:opacity .3s}
-#m.open{opacity:1;pointer-events:auto}
-#m .box{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:32px;max-width:520px;width:100%;transform:translateY(40px) scale(.94);transition:transform .45s cubic-bezier(.2,.9,.2,1)}
-#m.open .box{transform:none}#m h3{font-size:36px;letter-spacing:-.03em;margin:8px 0 12px}#m p{color:var(--muted)}
-#m .tags{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 22px}#m .tags span{background:var(--hl);color:#141414;padding:5px 12px;border-radius:999px;font-size:13px}
 footer{text-align:center;padding:50px 0 40px}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}}
 
@@ -235,13 +231,33 @@ main.wrap{padding-left:16px;padding-right:16px}.nav .wrap{padding:0 16px}
 .about .abh{font-size:clamp(24px,3vw,34px);line-height:1.15;letter-spacing:-.03em;margin:0 0 16px;font-weight:700}
 .about p{font-size:17px;line-height:1.65;color:var(--muted);letter-spacing:0;margin:0 0 14px}.about p+p{font-size:17px}
 .about p b{color:var(--ink);font-weight:600}
+
+/* Smaller, responsive text */
+.h1n{font-size:clamp(34px,5vw,60px)}
+.rl{font-size:clamp(17px,2vw,24px)}
+.sh h2{font-size:clamp(26px,3.2vw,38px)}
+.sb,.about p,.about p+p{font-size:clamp(15px,1.4vw,17px)}
+.about .abh{font-size:clamp(20px,2.2vw,26px)}
+.fp h3,.pc h3,.cl h3{font-size:clamp(22px,2.4vw,28px)}
+.what h3,.sk h3,.jh h3,.eb h3{font-size:clamp(17px,1.6vw,20px)}
+.what p,.pc>p,.ft li,.job li{font-size:15px}
+.chips span,.tg span{font-size:13px}
+.links a,.btn{font-size:15px}
+/* Smaller numbers and project text */
+.what .n{font-size:22px}
+.hl{padding:12px}
+.hl strong{font-size:20px}
+.fp h3,.pc h3{font-size:clamp(20px,2vw,24px)}
+.fp .lead,.pc>p{font-size:15px}
+.st b{width:24px;height:24px;font-size:12px}
+.st:not(:last-child)::after{left:27px}
 </style>
 </head>
 <body>
 <header class="nav"><div class="wrap">
   <a class="logo" href="#home"><span class="mk">V</span><span class="lt"><b>Vidhi</b><small>AI Engineer</small></span></a>
   <nav class="links" id="links"><span class="ind" id="ind"></span>
-    <a href="#home" class="on">Home</a><a href="#profile">Profile</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+    <a href="#home" class="on">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
   <div class="right"><button class="ib" id="theme" aria-label="Change theme">◐</button><button class="ib burger" id="burger" aria-label="Menu">☰</button></div>
 </div></header>
 
@@ -254,25 +270,24 @@ main.wrap{padding-left:16px;padding-right:16px}.nav .wrap{padding:0 16px}
   <h1 class="h1n rv2" style="--k:1">Vidhi<span>.</span></h1>
   <p class="rl rv2" style="--k:2">I’m <b id="w"></b><span class="cur2"></span></p>
   <p class="sb rv2" style="--k:3">I build AI-powered applications with Python, FastAPI and LLMs.</p>
-  <div class="btns rv2" style="--k:4"><a class="btn fill mag" href="#projects">See my work</a><a class="btn mag" href="#contact">Get in touch</a></div>
+  <div class="btns rv2" style="--k:4"><a class="btn fill mag" href="#projects">See my work</a><a class="btn mag" href="#contact">Get in touch</a><a class="btn mag" data-l="resume" href="#">Download resume</a></div>
   
 </section>
 
 
-<section class="sec" id="profile">
+<section class="sec" id="about">
   <div class="sh">
     <span class="mono">01</span>
-    <h2>Profile</h2>
+    <h2>About Me</h2>
   </div>
 
   <div class="grid">
     <div class="t s8 about">
-      <span class="abtag">Python · FastAPI · React · LLMs · RAG</span>
 
       <h3 class="abh">Software engineer with a passion for AI.</h3>
 
       <p>
-        I’m Vidhi, a software and AI engineer with a strong interest in
+        I’m Vidhi, an AI Engineer with a strong interest in
         Python, backend development and <b>Generative AI</b>.
         I enjoy building complete, end-to-end applications, from the
         backend and database to the user interface and AI features,
@@ -282,8 +297,7 @@ main.wrap{padding-left:16px;padding-right:16px}.nav .wrap{padding:0 16px}
       <p>
         I’m curious by nature and enjoy learning new technologies and
         adapting to new tools. I focus on building clean, dependable
-        and user-friendly software, and I’m open to full-time roles
-        in software and AI engineering.
+        and user-friendly software, and I’m open to full-time AI Engineer roles.
       </p>
     </div>
 
@@ -293,7 +307,7 @@ main.wrap{padding-left:16px;padding-right:16px}.nav .wrap{padding:0 16px}
       <div class="li">
         <div>
           <small>Current role</small>
-          <b>AI Engineer (Apprentice)</b>
+          <b>AI Engineer</b>
         </div>
       </div>
 
@@ -318,33 +332,6 @@ main.wrap{padding-left:16px;padding-right:16px}.nav .wrap{padding:0 16px}
         </div>
       </div>
     </div>
-
-    <div class="t s4 what">
-      <span class="n">01</span>
-      <h3>Full-stack apps</h3>
-      <p>From APIs and databases to the user interface, I build complete, reliable applications.</p>
-    </div>
-
-    <div class="t s4 what">
-      <span class="n">02</span>
-      <h3>AI features</h3>
-      <p>I add LLM-powered features such as chat, search and automation to applications.</p>
-    </div>
-
-    <div class="t s4 what">
-      <span class="n">03</span>
-      <h3>RAG &amp; Gen AI</h3>
-      <p>I build retrieval-based apps where an AI answers from your own documents and data.</p>
-    </div>
-
-    <div class="t">
-      <h4>Find me online</h4>
-      <div class="btns" style="margin:8px 0 0">
-        <a class="btn fill" data-l="resume" href="#">Download resume</a>
-        <a class="btn" data-l="linkedin" href="#">LinkedIn</a>
-        <a class="btn" data-l="github" href="#">GitHub</a>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -355,7 +342,8 @@ main.wrap{padding-left:16px;padding-right:16px}.nav .wrap{padding:0 16px}
       <span class="mono">01 · Full-stack + AI</span>
       <h3>LearningHub</h3>
       <p class="lead">A learning website with four portals and role-based access. Admins run the whole organization, teachers build courses with AI, and AI helps spot students who need extra support.</p>
-      <ul class="ft"><li style="--k:0">Four portals with role-based access (each person sees only their own portal)</li><li style="--k:1">Admin manages the whole organization</li><li style="--k:2">Teachers create courses, quizzes and assignments with AI</li><li style="--k:3">Add your own videos or YouTube videos to a course</li><li style="--k:4">ML model predicts each student’s level</li><li style="--k:5">Finds weak students and gives AI suggestions</li><li style="--k:6">AI chatbot that answers questions</li><li style="--k:7">Certificates with an approval flow</li></ul>
+      <p style="margin:12px 0 0"><b>Problem:</b> Teachers spend time building material, and struggling students are easy to miss.<br><b>Solution:</b> AI helps create course content, and a model flags students who need support.</p>
+    <ul class="ft"><li style="--k:0">Four portals with role-based access (each person sees only their own portal)</li><li style="--k:1">Admin manages the whole organization</li><li style="--k:2">Teachers create courses, quizzes and assignments with AI</li><li style="--k:3">Add your own videos or YouTube videos to a course</li><li style="--k:4">ML model predicts each student’s level</li><li style="--k:5">Finds weak students and gives AI suggestions</li><li style="--k:6">AI chatbot that answers questions</li><li style="--k:7">Certificates with an approval flow</li></ul>
       <div class="btns" style="margin:0"><a class="btn fill" href="https://learnhub-frontend-one.vercel.app/" target="_blank" rel="noopener">Live demo ↗</a><a class="btn" href="https://github.com/Vidhi4401/AI-Learning-Platfrom-" target="_blank" rel="noopener">Source code ↗</a></div>
     </div>
     <div class="fr">
@@ -370,6 +358,7 @@ main.wrap{padding-left:16px;padding-right:16px}.nav .wrap{padding:0 16px}
     <span class="mono">02 · Desktop app + AI</span>
     <h3>Nameplate Generator</h3>
     <p>A desktop app that reads the needed details from an engineering drawing (GA) using regex and an AI model. It then connects to AutoCAD and creates the nameplate in DWG and PDF, in the same format as given.</p>
+    <p style="margin:12px 0 0"><b>Problem:</b> Making one nameplate by hand took about 2 hours.<br><b>Solution:</b> The app reads the drawing and creates the files in AutoCAD.</p>
     <ul class="ft"><li style="--k:0">Finds the required data using regex and an LLM</li><li style="--k:1">Connects to AutoCAD by itself</li><li style="--k:2">Creates DWG and PDF in the required format</li></ul>
     <div class="ts"><div class="row"><small>Before</small><div class="bar"><i class="b1"></i></div><span>2 hours</span></div><div class="row"><small>After</small><div class="bar"><i class="b2" style="--w:4%"></i></div><span>2–5 min</span></div></div>
     <div class="tg"><span>Python</span><span>FastAPI</span><span>React</span><span>Electron</span><span>MongoDB</span><span>Claude API</span></div><span class="mono" style="margin-top:16px">In-house application</span>
@@ -378,6 +367,7 @@ main.wrap{padding-left:16px;padding-right:16px}.nav .wrap{padding:0 16px}
     <span class="mono">03 · Web app + AI</span>
     <h3>G-Lens</h3>
     <p>A document comparison website. It reads text from scanned PDFs, compares two versions, and shows what changed.</p>
+    <p style="margin:12px 0 0"><b>Problem:</b> Comparing two versions by eye took 2–3 hours.<br><b>Solution:</b> The app reads both and boxes the changed parts.</p>
     <ul class="ft"><li style="--k:0">Reads scanned PDFs with OCR (Tesseract and PaddleOCR)</li><li style="--k:1">Shows differences in text or image form</li><li style="--k:2">Highlights changes by drawing boxes on the changed parts</li></ul>
     <div class="ts"><div class="row"><small>Before</small><div class="bar"><i class="b1"></i></div><span>2–3 hours</span></div><div class="row"><small>After</small><div class="bar"><i class="b2" style="--w:3%"></i></div><span>5 min</span></div></div>
     <div class="tg"><span>FastAPI</span><span>React</span><span>MySQL</span><span>Claude API</span><span>Tesseract</span><span>PaddleOCR</span></div>
@@ -388,7 +378,8 @@ main.wrap{padding-left:16px;padding-right:16px}.nav .wrap{padding:0 16px}
       <span class="mono">04 · Data + Dashboard</span>
       <h3>Leadership Analytics Dashboard</h3>
       <p class="lead">A dashboard for company leaders. It pulls read-only data from the company’s data lake and Salesforce, stores it in PostgreSQL, prepares it for reporting, does the calculations, and shows the results as charts.</p>
-      <ul class="ft"><li style="--k:0">Connects to the company’s data lake and Salesforce with read-only access</li><li style="--k:1">Saves the data in PostgreSQL</li><li style="--k:2">Builds data marts (fact and dimension tables) as needed and runs the calculations</li><li style="--k:3">Many filters and group-wise views</li><li style="--k:4">Bar, line and donut charts</li></ul>
+      <p style="margin:12px 0 0"><b>Problem:</b> Company data sat in separate systems.<br><b>Solution:</b> One dashboard brings it together, using read-only access.</p>
+    <ul class="ft"><li style="--k:0">Connects to the company’s data lake and Salesforce with read-only access</li><li style="--k:1">Saves the data in PostgreSQL</li><li style="--k:2">Builds data marts (fact and dimension tables) as needed and runs the calculations</li><li style="--k:3">Many filters and group-wise views</li><li style="--k:4">Bar, line and donut charts</li></ul>
       <span class="mono">Company application · no public link</span>
     </div>
     <div class="fr2">
@@ -408,7 +399,7 @@ main.wrap{padding-left:16px;padding-right:16px}.nav .wrap{padding:0 16px}
 </div></section>
 
 <section class="sec" id="experience"><div class="sh"><span class="mono">04</span><h2>Experience</h2></div><div class="grid">
-  <div class="t s8 xp"><h4>Work experience</h4><div class="tlv"><div class="job" style="--k:0"><span class="dot"></span><div class="jh"><div><h3>Apprentice, AI Engineer</h3><span class="co">GMM Pfaudler</span></div><span class="dt">Jun 2026 – Present</span></div><ul><li>Manage and improve full-stack apps used inside the company.</li><li>Add LLMs (AI chat models) to apps to reduce manual work.</li><li>Build RAG apps, where an AI answers using the company’s own information.</li><li>Work with Python, FastAPI and React on real company projects.</li></ul></div><div class="job" style="--k:1"><span class="dot"></span><div class="jh"><div><h3>AI/ML Intern</h3><span class="co">Tech Elecon</span></div><span class="dt">Dec 2025 – Apr 2026</span></div><ul><li>Worked on AI and machine learning tasks as an intern.</li><li>Learned how AI models are built, tested and used in real applications.</li></ul></div></div></div>
+  <div class="t s8 xp"><h4>Work experience</h4><div class="tlv"><div class="job" style="--k:0"><span class="dot"></span><div class="jh"><div><h3>AI Engineer</h3><span class="co">GMM Pfaudler</span></div><span class="dt">Jun 2026 – Present</span></div><ul><li>Manage and improve full-stack apps used inside the company.</li><li>Add LLMs (AI chat models) to apps to reduce manual work.</li><li>Build RAG apps, where an AI answers using the company’s own information.</li><li>Work with Python, FastAPI and React on real company projects.</li></ul></div><div class="job" style="--k:1"><span class="dot"></span><div class="jh"><div><h3>AI/ML Intern</h3><span class="co">Tech Elecon</span></div><span class="dt">Dec 2025 – Apr 2026</span></div><ul><li>Worked on AI and machine learning tasks as an intern.</li><li>Learned how AI models are built, tested and used in real applications.</li></ul></div></div></div>
   <div class="t s4 ed2"><h4>Education</h4>
     <div class="eb" style="--k:0"><span class="dt">2022 – 2026</span><h3>B.Tech, Computer Engineering</h3><span class="co">CVMU · MBIT College</span><p class="cgp">CGPA: <b>9.26</b> / 10</p></div>
     <div class="eb" style="--k:1"><span class="dt">2023 – 2025</span><h3>Minor Degree in Robotics</h3><span class="co">CVMU · MBIT College</span></div></div>
@@ -430,8 +421,6 @@ main.wrap{padding-left:16px;padding-right:16px}.nav .wrap{padding:0 16px}
 </main>
 <footer class="mono">© 2026 Vidhi · Made with care</footer>
 
-<div id="m"><div class="box"><span class="mono" id="mk"></span><h3 id="mt"></h3><p id="md"></p><div class="tags" id="mg"></div><button class="btn fill" id="mc">Close</button></div></div>
-
 <script>
 // ===== EDIT YOUR LINKS HERE =====
 // Replace the text between the quotes. Nothing else needs to change.
@@ -443,12 +432,6 @@ const LINKS={
 };
 // ================================
 const $=id=>document.getElementById(id);
-const P=[{k:'Backend + AI',t:'G-Lens',d:'Reads two engineering drawing PDFs, lines them up, and shows what changed between them. It saves hours of checking by eye.',g:['Python','FastAPI','PDF Vision']},
-{k:'RAG',t:'Question Paper Generator',d:'Takes study material, finds the right parts with AI search, writes a question paper, and exports it as a PDF.',g:['Streamlit','FAISS','LLM']},
-{k:'Chatbot',t:'SOP Chatbot',d:'Staff ask questions in plain words. The bot reads company SOP documents and answers from them.',g:['RAG','Embeddings','Chat UI']}];
-const m=$('m'),close=()=>m.classList.remove('open');
-document.querySelectorAll('.pj').forEach(el=>el.onclick=()=>{const p=P[el.dataset.i];$('mk').textContent=p.k;$('mt').textContent=p.t;$('md').textContent=p.d;$('mg').innerHTML=p.g.map(x=>`<span>${x}</span>`).join('');m.classList.add('open')});
-$('mc').onclick=close;m.onclick=e=>{if(e.target===m)close()};addEventListener('keydown',e=>e.key==='Escape'&&close());
 // reveal
 const io=new IntersectionObserver(e=>e.forEach(x=>x.target.classList.toggle('in',x.isIntersecting)),{threshold:.1});
 document.querySelectorAll('.sh,.hero').forEach(el=>io.observe(el));
@@ -465,8 +448,6 @@ $('burger').onclick=()=>{const o=$('links').classList.toggle('open');$('burger')
 // clock, copy, theme
 const W=['an AI Engineer'];const w=$('w');let wi=0,wc=0,wd=false;
 (function ty(){const t=W[wi];w.textContent=t.slice(0,wc);if(W.length===1&&wc===t.length)return;let d=wd?35:75;if(!wd&&wc===t.length){wd=true;d=1500}else if(wd&&wc===0){wd=false;wi=(wi+1)%W.length;d=350}else wc+=wd?-1:1;setTimeout(ty,d)})();
-const co=new IntersectionObserver(e=>e.forEach(x=>{const el=x.target,n=+el.dataset.n,s=el.dataset.s||'';clearInterval(el._t);if(!x.isIntersecting){el.textContent='0';return}let i=0;el._t=setInterval(()=>{i=Math.min(n,i+Math.ceil(n/30));el.textContent=i+s;if(i>=n)clearInterval(el._t)},40)}),{threshold:.6});
-document.querySelectorAll('[data-n]').forEach(el=>co.observe(el));
 const hero=$('home');
 hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;hero.style.setProperty('--mx',x+'px');hero.style.setProperty('--my',y+'px');hero.style.setProperty('--px',(x/r.width-.5)*2);hero.style.setProperty('--py',(y/r.height-.5)*2)});
 hero.addEventListener('pointerleave',()=>{hero.style.setProperty('--px',0);hero.style.setProperty('--py',0)});
